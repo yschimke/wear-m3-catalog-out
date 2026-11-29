@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-25T23:51:21.270Z",
+  "generatedAt": "2026-11-29T18:27:24.712Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/wear-m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "ad0b8ba3a5d5af438f2e1501bcbfb0711721ab24",
+        "subject": "chore(deps): update compose-ai-tools to v2.105.0 (#987)",
+        "at": "2026-11-29T18:22:07Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "4e1c3c7777a8c84fb478cb5e846c256b84cbf19f",
         "subject": "chore(deps): update dependency com.android.application to v9.5.3 (#986)",
@@ -474,14 +482,6 @@
         "sha": "db672294befdea527dd8f0741ca1d45063429aaa",
         "subject": "chore(deps): update ci toolchain (#927)",
         "at": "2026-11-16T02:13:00Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "85706bb650441a266ae34fd1259ced5997558519",
-        "subject": "fix(deps): update compose-ai-tools (#926)",
-        "at": "2026-11-15T16:57:16Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
