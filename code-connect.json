@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":catalog"
   },
-  "generatedAt": "2026-11-26T00:01:58.249Z",
+  "generatedAt": "2026-11-29T18:41:41.505Z",
   "mappings": [
     {
       "componentId": "Auth/SignInButton",
