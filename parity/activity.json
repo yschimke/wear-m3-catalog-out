@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-29T22:17:43.465Z",
+  "generatedAt": "2026-11-30T00:53:47.213Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/wear-m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "97422bfa7dc68eb5a0154abc42ac6d6084cc022c",
+        "subject": "chore(deps): update ci toolchain (#989)",
+        "at": "2026-11-30T00:47:45Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "bba2b9722fd9fe0adebe7275ff471b950b249cc1",
         "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.29.0 (#988)",
@@ -474,14 +482,6 @@
         "sha": "7e84091c171216f80cd81413a29140f0cb45ed81",
         "subject": "fix(deps): update compose-ai-tools (#929)",
         "at": "2026-11-17T03:23:33Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c4092b6686405e42f0d46d68982c443d3f387c87",
-        "subject": "fix(deps): update compose-ai-tools (#928)",
-        "at": "2026-11-16T13:41:29Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
