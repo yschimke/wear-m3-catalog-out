@@ -1,0 +1,204 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ee.schimke.wearcmp",
+    "module": "wear-compose-material-core",
+    "version": "1.7.1-cmp03",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "ee.schimke.wearcmp",
+          "module": "port-runtime",
+          "version": {
+            "requires": "1.7.1-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wear-compose-material-core-metadata-1.7.1-cmp03.jar",
+          "url": "wear-compose-material-core-1.7.1-cmp03.jar",
+          "size": 20915,
+          "sha512": "d73cc54b21876dcf495ce5b34eefa0488249370a04590537010f4fae4cc5671ec8719546f17a118e715b794dc06c044eac71b7d5dc99a854e0b097062e4cccf4",
+          "sha256": "5340f2263b6c38b4130fe1c0e63be4de1ab0a6682558ff980f09c0ccf2158c7f",
+          "sha1": "31572c182eb91ecf3c1a27fef63f4b4bf3299a91",
+          "md5": "44a2e6716254486e4962c5295d95dcf2"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "wear-compose-material-core-kotlin-1.7.1-cmp03-sources.jar",
+          "url": "wear-compose-material-core-1.7.1-cmp03-sources.jar",
+          "size": 48338,
+          "sha512": "185063932bb08524c40dc8517181bf0754a70fd4d41815a57100471b611325f4b9cf42a9bd103546746747bb1bcb93116fcacee8b7e6f81151fcda3886361dbc",
+          "sha256": "2f22352dc0b54fcbf1c0b2d18adaa1bab3a7a8ba5ced0e48a015198ce2872558",
+          "sha1": "4ec79edf21306035e00a82b7b5dd61108071b17f",
+          "md5": "7f15f5bb6797e63aefdf6ec096c18d17"
+        }
+      ]
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../wear-compose-material-core-jvm/1.7.1-cmp03/wear-compose-material-core-jvm-1.7.1-cmp03.module",
+        "group": "ee.schimke.wearcmp",
+        "module": "wear-compose-material-core-jvm",
+        "version": "1.7.1-cmp03"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../wear-compose-material-core-jvm/1.7.1-cmp03/wear-compose-material-core-jvm-1.7.1-cmp03.module",
+        "group": "ee.schimke.wearcmp",
+        "module": "wear-compose-material-core-jvm",
+        "version": "1.7.1-cmp03"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../wear-compose-material-core-jvm/1.7.1-cmp03/wear-compose-material-core-jvm-1.7.1-cmp03.module",
+        "group": "ee.schimke.wearcmp",
+        "module": "wear-compose-material-core-jvm",
+        "version": "1.7.1-cmp03"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../wear-compose-material-core-wasm-js/1.7.1-cmp03/wear-compose-material-core-wasm-js-1.7.1-cmp03.module",
+        "group": "ee.schimke.wearcmp",
+        "module": "wear-compose-material-core-wasm-js",
+        "version": "1.7.1-cmp03"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../wear-compose-material-core-wasm-js/1.7.1-cmp03/wear-compose-material-core-wasm-js-1.7.1-cmp03.module",
+        "group": "ee.schimke.wearcmp",
+        "module": "wear-compose-material-core-wasm-js",
+        "version": "1.7.1-cmp03"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../wear-compose-material-core-wasm-js/1.7.1-cmp03/wear-compose-material-core-wasm-js-1.7.1-cmp03.module",
+        "group": "ee.schimke.wearcmp",
+        "module": "wear-compose-material-core-wasm-js",
+        "version": "1.7.1-cmp03"
+      }
+    }
+  ]
+}

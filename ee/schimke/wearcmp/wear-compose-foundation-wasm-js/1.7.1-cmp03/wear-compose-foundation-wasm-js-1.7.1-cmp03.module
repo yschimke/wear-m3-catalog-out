@@ -1,0 +1,200 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../wear-compose-foundation/1.7.1-cmp03/wear-compose-foundation-1.7.1-cmp03.module",
+    "group": "ee.schimke.wearcmp",
+    "module": "wear-compose-foundation",
+    "version": "1.7.1-cmp03",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "ee.schimke.wearcmp",
+          "module": "port-runtime",
+          "version": {
+            "requires": "1.7.1-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.skiko",
+          "module": "skiko",
+          "version": {
+            "requires": "0.156.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wear-compose-foundation-wasm-js-1.7.1-cmp03.klib",
+          "url": "wear-compose-foundation-wasm-js-1.7.1-cmp03.klib",
+          "size": 777679,
+          "sha512": "2af910fc2dcc39d752db99c88a707b0b72d56c96750f4bf3d5413d268d3efe428800a7adadd5bb5f2c82102809646d99fc267e9fb53b7ca0be3d98668f8a31eb",
+          "sha256": "d9c8439871a92ac8161e7f52bb05af93eb7790e7977d752cdd277ceeeadc80b1",
+          "sha1": "14956d92a25820089524358e942e5440c52bb014",
+          "md5": "2c166f3f68fdfdc9d3483fc37ee07574"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "ee.schimke.wearcmp",
+          "module": "port-runtime",
+          "version": {
+            "requires": "1.7.1-cmp03"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.skiko",
+          "module": "skiko",
+          "version": {
+            "requires": "0.156.1"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.6.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wear-compose-foundation-wasm-js-1.7.1-cmp03.klib",
+          "url": "wear-compose-foundation-wasm-js-1.7.1-cmp03.klib",
+          "size": 777679,
+          "sha512": "2af910fc2dcc39d752db99c88a707b0b72d56c96750f4bf3d5413d268d3efe428800a7adadd5bb5f2c82102809646d99fc267e9fb53b7ca0be3d98668f8a31eb",
+          "sha256": "d9c8439871a92ac8161e7f52bb05af93eb7790e7977d752cdd277ceeeadc80b1",
+          "sha1": "14956d92a25820089524358e942e5440c52bb014",
+          "md5": "2c166f3f68fdfdc9d3483fc37ee07574"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "wear-compose-foundation-wasm-js-1.7.1-cmp03-sources.jar",
+          "url": "wear-compose-foundation-wasm-js-1.7.1-cmp03-sources.jar",
+          "size": 230759,
+          "sha512": "ac2f3d9188d618b045152139c0aba52e23c4431410d5a274ceba887d4f79851441e8be420070762ba618946622444dca324f3a4bfa43104c94301df9e1ba1424",
+          "sha256": "4c381b9c9f036745a4af250706dff4395fb75f5c86d1ba02aaafffa9b9dd5e98",
+          "sha1": "1f51f0419be33216fae6243834a89861ce5f1b2a",
+          "md5": "5085152c833f0b2d2b9ec697a3732cf0"
+        }
+      ]
+    }
+  ]
+}
