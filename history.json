@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "2965eaa3b2a8f6c1adcbd6d8b4b47a82ce01769c",
+    "generatedFrom": "7e068f96092fa78e8237d4461d70169ce27e6dce",
     "previews": {
         "catalog-desktop/ee.schimke.wearm3catalog.sections.ButtonsKt.ButtonRowGroup": {
             "path": "renders/catalog-desktop/ButtonRowGroup-91cd010c.png",
@@ -4038,6 +4038,13 @@
             "path": "renders/catalog-desktop/SuccessConfirmation_192dp-7231e2cf.png",
             "versions": [
                 {
+                    "blob": "27ea4479c1a40445cf729ea6054420504c416467",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "b02791a094582571914891d21c61ef3855d34098",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -4045,13 +4052,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_192dp_VARIANT_no-text": {
             "path": "renders/catalog-desktop/SuccessConfirmation_192dp_VARIANT_no_text-cad7163f.png",
             "versions": [
+                {
+                    "blob": "f49a44f96a30854ea0b4dded794d6b9723c25999",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "a92102f4d8bc4caf22825e95b51c30777ed34ace",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -4060,13 +4074,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_204dp": {
             "path": "renders/catalog-desktop/SuccessConfirmation_204dp-7c8830c3.png",
             "versions": [
+                {
+                    "blob": "4a8389c8db3fa4b6f0982201567c84cc6994615f",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "bf1c95f25c071cffefae2271e6abed25ae20234e",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -4075,13 +4096,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_204dp_VARIANT_no-text": {
             "path": "renders/catalog-desktop/SuccessConfirmation_204dp_VARIANT_no_text-f881090d.png",
             "versions": [
+                {
+                    "blob": "87740a2fddda65624ad7cf1dbc8305fd6298af85",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "54c0db03f7e03eec7ec910d48b238b03ebc04bd8",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -4090,13 +4118,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_216dp": {
             "path": "renders/catalog-desktop/SuccessConfirmation_216dp-7479ca4c.png",
             "versions": [
+                {
+                    "blob": "91c7290b6418d893e07ea216054e55e9baec8ce1",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "ad25ce004bd66def658ccca406ac068900e59533",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -4105,13 +4140,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_216dp_VARIANT_no-text": {
             "path": "renders/catalog-desktop/SuccessConfirmation_216dp_VARIANT_no_text-db7b72c1.png",
             "versions": [
+                {
+                    "blob": "4a7cfc7f54dfa833995975ae72e6413ae7f5987f",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "d42b95d7d2462f6de57bc9fe3f1a0a666537d2f4",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -4120,13 +4162,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_225dp": {
             "path": "renders/catalog-desktop/SuccessConfirmation_225dp-9e0a63a4.png",
             "versions": [
+                {
+                    "blob": "348e696039c18ce8d977e676c3cd422b6a386b91",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "b7ab6007c541a0d61c63b884388b08220c2cdc33",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -4135,13 +4184,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_225dp_VARIANT_no-text": {
             "path": "renders/catalog-desktop/SuccessConfirmation_225dp_VARIANT_no_text-692462c8.png",
             "versions": [
+                {
+                    "blob": "da2f94326304568db616b6628bc39419c5105917",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "bd66e704a4fdb7f938ec7186177d9dfe3f742b39",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -4150,13 +4206,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_240dp": {
             "path": "renders/catalog-desktop/SuccessConfirmation_240dp-4a3b7e95.png",
             "versions": [
+                {
+                    "blob": "e76ea7510a5eee0e015b8969e5b77434f104251d",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "4f475c78cba39a99fc3d3ad24ad0485ab8f11f2c",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -4165,13 +4228,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_240dp_VARIANT_no-text": {
             "path": "renders/catalog-desktop/SuccessConfirmation_240dp_VARIANT_no_text-9baa2b51.png",
             "versions": [
+                {
+                    "blob": "9daa4a8ef4b4bc750fdf6b84f37e1cee8b3f68af",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "c755400a81ce8a2ec21c13d408d8542657ae68ee",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -4180,7 +4250,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10099,6 +10169,13 @@
             "path": "renders/catalog-desktop/GestureClickIndicator-a07cc7cf.png",
             "versions": [
                 {
+                    "blob": "4874ef66def8277576531e7c87942d0c3fa85185",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "181382f13a570faf792c346d807bd6db563e6f62",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10106,13 +10183,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureClickIndicator_VARIANT_dismiss": {
             "path": "renders/catalog-desktop/GestureClickIndicator_VARIANT_dismiss-53ab3a55.png",
             "versions": [
+                {
+                    "blob": "4e5b4e6b7d3a8e3aa4d0ca11e1acdc574270b4c0",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "76891dcb5c5bdf5930ff4b2739ab74fc9f421842",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -10121,7 +10205,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10151,6 +10235,13 @@
             "path": "renders/catalog-desktop/GestureClickIndicator_VARIANT_small_indicator-d1dba8bb.png",
             "versions": [
                 {
+                    "blob": "bb2fdacc9b154512d3ebe9a521acfb804ba1109e",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "c84204d4a98e1b16c629ff78400d678676bef514",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10158,13 +10249,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureHorizontalPages_192dp": {
             "path": "renders/catalog-desktop/GestureHorizontalPages_192dp-9ddffd85.png",
             "versions": [
+                {
+                    "blob": "6228d37aae94521a5b43ca01339d19c5e21f7c53",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
                 {
                     "blob": "4181e140149f6b7bf3433c30a0348f47c3bc4fed",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
@@ -10173,7 +10271,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10196,6 +10294,13 @@
             "path": "renders/catalog-desktop/GestureHorizontalPages_204dp-b03f29b4.png",
             "versions": [
                 {
+                    "blob": "a04a4323560f7b82bbb0ed7efb7ab3b0bbb6679e",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "07de07ec1b0835a8c79a11679f9c366a9aa6e9f0",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10203,7 +10308,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10226,6 +10331,13 @@
             "path": "renders/catalog-desktop/GestureHorizontalPages_216dp-766dfd9d.png",
             "versions": [
                 {
+                    "blob": "364d49726f4a42f2d853a2b7dd994155eaa14b06",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "5fffd161bd7db3af1f861c7c8fdbaa73356013fd",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10233,7 +10345,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10256,6 +10368,13 @@
             "path": "renders/catalog-desktop/GestureHorizontalPages_225dp-873f4230.png",
             "versions": [
                 {
+                    "blob": "77178375bfbfc5547b431e57871cb48aecd74091",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "9bf83e20fb40afa9b4b3a14d38c89375654a9a4a",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10263,7 +10382,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10286,6 +10405,13 @@
             "path": "renders/catalog-desktop/GestureHorizontalPages_240dp-3910f1eb.png",
             "versions": [
                 {
+                    "blob": "9ef76cdb6376bd3aa74e3fee9d25c744a91cf6ff",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "e9d4d9dcac61ee159551462d84d715569f826506",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10293,7 +10419,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10316,6 +10442,13 @@
             "path": "renders/catalog-desktop/GestureScrollIndicator_192dp-7efc27fe.png",
             "versions": [
                 {
+                    "blob": "b96320e93777611b8f1073c0ca7895989a3d5eb9",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "e0461c5fc502157f3004524c44e51bdb87feb86b",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10323,7 +10456,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10346,6 +10479,13 @@
             "path": "renders/catalog-desktop/GestureScrollIndicator_204dp-259257c3.png",
             "versions": [
                 {
+                    "blob": "9827e741d1bacfe7d0b46023e8f13dee8c309cd8",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "e322626ec66c1d818c82e78e49ec62c6f856cb96",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10353,7 +10493,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10376,6 +10516,13 @@
             "path": "renders/catalog-desktop/GestureScrollIndicator_216dp-f6075d9e.png",
             "versions": [
                 {
+                    "blob": "2e0acfb78fd22dcd42ab4f25e524c085e4976d35",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "61dd94d562ff93452e0a4f662eb192fd7be5c121",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10383,7 +10530,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10406,6 +10553,13 @@
             "path": "renders/catalog-desktop/GestureScrollIndicator_225dp-d5906d83.png",
             "versions": [
                 {
+                    "blob": "d2ca30cf3411fb8809a3b95c243036d4eb2fe245",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "1b19b323fb8efab68710ec206d546f9e184c56b3",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10413,7 +10567,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10436,6 +10590,13 @@
             "path": "renders/catalog-desktop/GestureScrollIndicator_240dp-7a3589c8.png",
             "versions": [
                 {
+                    "blob": "d28bdce0eec1dbfe39eb1c0a724757f1bab2f1e7",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "f8bb780104581960d975cf525524aa39d210c38a",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10443,7 +10604,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10466,6 +10627,13 @@
             "path": "renders/catalog-desktop/GestureVerticalPages_192dp-b7e2f452.png",
             "versions": [
                 {
+                    "blob": "264327a4fdfeb6921a70707675adf419b5fc5296",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "d24273d56a3248db8809b1dedfb9a125f8528e68",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10473,7 +10641,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10496,6 +10664,13 @@
             "path": "renders/catalog-desktop/GestureVerticalPages_204dp-a5b9af58.png",
             "versions": [
                 {
+                    "blob": "f207d904ee1d0948dfafb1b3acc1c17ec9d2ad62",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "13ada580b32d43e49c94d003de10c077b5cb71b8",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10503,7 +10678,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10526,6 +10701,13 @@
             "path": "renders/catalog-desktop/GestureVerticalPages_216dp-8b467339.png",
             "versions": [
                 {
+                    "blob": "5ead54600ec314ed9d99dae797209417268f0d94",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "c9b413ed4d828d2d34a8be9192fc518aedfeb72f",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10533,7 +10715,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10556,6 +10738,13 @@
             "path": "renders/catalog-desktop/GestureVerticalPages_225dp-4fca25ce.png",
             "versions": [
                 {
+                    "blob": "4793bebc1909be98b02138caa9c5aad6d3bd1e32",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "c0a614ee1d51287f80e5a09567621d4bf17e5260",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10563,7 +10752,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -10586,6 +10775,13 @@
             "path": "renders/catalog-desktop/GestureVerticalPages_240dp-241b42ff.png",
             "versions": [
                 {
+                    "blob": "bf4aa2ee8b5a1708169622910ca5f1ff59dd0c6b",
+                    "commit": "7e068f96092fa78e8237d4461d70169ce27e6dce",
+                    "date": "2026-12-03T09:56:17Z",
+                    "sourceSha": "ef3f7299",
+                    "commits": 1
+                },
+                {
                     "blob": "471a8cecaea9c00810676bf295f6cad83ef455af",
                     "commit": "a83f06e12138a790911be513538826e7ac539baf",
                     "date": "2026-09-11T14:27:21Z",
@@ -10593,7 +10789,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
