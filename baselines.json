@@ -1572,7 +1572,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_192dp-7231e2cf.png",
-    "sha256": "264c9d5406f3ddff81dc8c4926af9e05c111f29c757573daf3dd1ba26b5de767",
+    "sha256": "f9d5a327d217cfb62dd4249edc0c28dc7f4d0abb578efdd1693e1a1d22920012",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_192dp_VARIANT_no-text": {
@@ -1580,7 +1580,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_192dp_VARIANT_no_text-cad7163f.png",
-    "sha256": "78ec2be1cbaaf040b1318755df91d1c53872d9556b93bb812240257f289a020d",
+    "sha256": "ceab9b02d6aebf4bbdab62e5ce691eac60b18503e3302b07c33f5cb28252bdaa",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_204dp": {
@@ -1588,7 +1588,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_204dp-7c8830c3.png",
-    "sha256": "82faa01d06cbcd8a4153e8a13521183bfbb13532985273cd8e6404dda495f3b1",
+    "sha256": "5cdd54af211e122838c182984652d9bc8ac0623b0dc2ca7148256a47b75f2e3b",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_204dp_VARIANT_no-text": {
@@ -1596,7 +1596,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_204dp_VARIANT_no_text-f881090d.png",
-    "sha256": "3162c1e74ad42f3390c8a8eb6ac1be1fb84b754b6a5d0421f812bface8a8ae29",
+    "sha256": "4c1148285a50e0f1a7b83919b1c25e9903075767cb4ccf3cda5f13be0a7c3210",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_216dp": {
@@ -1604,7 +1604,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_216dp-7479ca4c.png",
-    "sha256": "26cb35f0964191d30cbddfb880c4ddea5e398174284f2add0734c99c4df8f088",
+    "sha256": "573f336274ca6edaadea2035f08a38547a4e2aad95e7861303028bde39a290ea",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_216dp_VARIANT_no-text": {
@@ -1612,7 +1612,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_216dp_VARIANT_no_text-db7b72c1.png",
-    "sha256": "5e9cdb3f7270bd03397d6bd921da5fad5c38ed851ab64120a088abb67bff0bd9",
+    "sha256": "0be5650ab73a1e5655a3ac7979215c0df691cd858924d47c48e8266752be68b6",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_225dp": {
@@ -1620,7 +1620,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_225dp-9e0a63a4.png",
-    "sha256": "6deb00e2992ea7988ab469efe92d3ab36d881124aa6bb9a171ac34dac240f198",
+    "sha256": "48ad8027419019e58d96e3298865236ecc1e46d86563bd598650e1b42892acfb",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_225dp_VARIANT_no-text": {
@@ -1628,7 +1628,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_225dp_VARIANT_no_text-692462c8.png",
-    "sha256": "b4607e81f29cda8cb535a9821ee39a0745d151d44ba1ecb780e3c4b7cde78c86",
+    "sha256": "0de36b4291a51233fc0fb257ba11f373f9c908630aaea211482dac73ac056b18",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_240dp": {
@@ -1636,7 +1636,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_240dp-4a3b7e95.png",
-    "sha256": "51750bbbbd78bd73b1ad981020782e071e0cdfa0695378a620460a367e02e879",
+    "sha256": "0333593d9a3d404a33f4d35de0978d3f7df435b4eb6523e18f9cbe627825e6e0",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.DialogsKt.SuccessConfirmation_240dp_VARIANT_no-text": {
@@ -1644,7 +1644,7 @@
     "functionName": "SuccessConfirmation",
     "module": "catalog-desktop",
     "renderBasename": "SuccessConfirmation_240dp_VARIANT_no_text-9baa2b51.png",
-    "sha256": "8633d652ea989109e98d813f6c685146273210bf80aab02c304905457293b775",
+    "sha256": "b83de43af7d5d126302833a5d186d525d9f765afffce045bf3dc5cc652713545",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.EdgeButtonsKt.ScreenEdgeButton": {
@@ -4364,7 +4364,7 @@
     "functionName": "GestureClickIndicator",
     "module": "catalog-desktop",
     "renderBasename": "GestureClickIndicator-a07cc7cf.png",
-    "sha256": "2017d978a0d107869c98b12ebd553c7ed062ceada11b79401854d891375dda88",
+    "sha256": "dbd061e47a2b37f814959db914a2a0b3adcf246af5653009c106ece103f61573",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureClickIndicator_VARIANT_dismiss": {
@@ -4372,7 +4372,7 @@
     "functionName": "GestureClickIndicator",
     "module": "catalog-desktop",
     "renderBasename": "GestureClickIndicator_VARIANT_dismiss-53ab3a55.png",
-    "sha256": "fdfdbe6219ee90c04d339182dd96be255752185aa23fada035e50377ee05fe08",
+    "sha256": "dd6462d13045915dec1aaf698db874cc0a44bc71eeb42f18928f588dc7509154",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureClickIndicator_VARIANT_gestures-off": {
@@ -4388,7 +4388,7 @@
     "functionName": "GestureClickIndicator",
     "module": "catalog-desktop",
     "renderBasename": "GestureClickIndicator_VARIANT_small_indicator-d1dba8bb.png",
-    "sha256": "65a5cab80766af6fbc47a3b4e2263bafe2df123f86cee619e8db838886e50689",
+    "sha256": "03ea069255a32b0ad99900230be77e58c9ec6fa5668649caad2a79782a7c5797",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureHorizontalPages_192dp": {
@@ -4396,7 +4396,7 @@
     "functionName": "GestureHorizontalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureHorizontalPages_192dp-9ddffd85.png",
-    "sha256": "9accf704ed4e2645cc917d7ebcc57edac4c9b26e57e6ce9dd64e273d66dc0e04",
+    "sha256": "d1f64c4d3d3f709c55964e2f7ced53647fdb294b67cf86695dffe05f81ee953e",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureHorizontalPages_192dp_VARIANT_gestures-off": {
@@ -4412,7 +4412,7 @@
     "functionName": "GestureHorizontalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureHorizontalPages_204dp-b03f29b4.png",
-    "sha256": "e5d04c035fff1f91f5fcef66f69bd9e27707a754c9775f09b6e59c5d0fff6713",
+    "sha256": "0c58e8542a585cd5a97e108918653d2079be33f6f27181d7bd60dae35c79cbdc",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureHorizontalPages_204dp_VARIANT_gestures-off": {
@@ -4428,7 +4428,7 @@
     "functionName": "GestureHorizontalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureHorizontalPages_216dp-766dfd9d.png",
-    "sha256": "7a671555cb1757ce4e0eb5e2a064fd4e4d3730d836bdbb3f682332b3a58e68d8",
+    "sha256": "0e70e2dc9ac5031f0982a75d2b1b7f060001677ac65ae9ab646f8f7c55dd1dd5",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureHorizontalPages_216dp_VARIANT_gestures-off": {
@@ -4444,7 +4444,7 @@
     "functionName": "GestureHorizontalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureHorizontalPages_225dp-873f4230.png",
-    "sha256": "49225083318ee91c48ff375a108560bca4a9569eb12fc5c926e0541d1afa7939",
+    "sha256": "5756f82f9ba3e79e113bfb4c798af200734fa294d11b17ac16cde5a870139e7a",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureHorizontalPages_225dp_VARIANT_gestures-off": {
@@ -4460,7 +4460,7 @@
     "functionName": "GestureHorizontalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureHorizontalPages_240dp-3910f1eb.png",
-    "sha256": "41772f351f07f4822be15165ec50a6670a0feb2953820fab5e70ef3bb9aadedc",
+    "sha256": "d0ce19b01bf051159bfba94b92c2a34dc075e6ce4d197fae08b6d833afe26380",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureHorizontalPages_240dp_VARIANT_gestures-off": {
@@ -4476,7 +4476,7 @@
     "functionName": "GestureScrollIndicator",
     "module": "catalog-desktop",
     "renderBasename": "GestureScrollIndicator_192dp-7efc27fe.png",
-    "sha256": "e9d5bec8a5ed23659bf3bb8745ed99770c2508f0020d510693741a8ead7bc1a6",
+    "sha256": "80100cb1f83abed2442eacd092b86933c3af34dd63be466222214946df532554",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureScrollIndicator_192dp_VARIANT_gestures-off": {
@@ -4492,7 +4492,7 @@
     "functionName": "GestureScrollIndicator",
     "module": "catalog-desktop",
     "renderBasename": "GestureScrollIndicator_204dp-259257c3.png",
-    "sha256": "70b6aebc5027189409af1e37b7c628de0ebd3d19d5edaaa706ec52ebacd99d82",
+    "sha256": "1039d6fee71ed9f5bbde4151e8672665aecdf891ec55d37f36e9250328d9e06b",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureScrollIndicator_204dp_VARIANT_gestures-off": {
@@ -4508,7 +4508,7 @@
     "functionName": "GestureScrollIndicator",
     "module": "catalog-desktop",
     "renderBasename": "GestureScrollIndicator_216dp-f6075d9e.png",
-    "sha256": "3a5adcec7d670e051a3e1c233aa264e19eea1088edf147023f8b94e11a841af0",
+    "sha256": "08966a332cdeda8b3491f54eedf627843fb5bdafa860a8050e6747cc33388998",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureScrollIndicator_216dp_VARIANT_gestures-off": {
@@ -4524,7 +4524,7 @@
     "functionName": "GestureScrollIndicator",
     "module": "catalog-desktop",
     "renderBasename": "GestureScrollIndicator_225dp-d5906d83.png",
-    "sha256": "8a2088f220d533ddb75b3184e3c27cd6684d3f9dbb18e7f9d375a784a99b0a8e",
+    "sha256": "00fbe8c126c8f427f98b1f699e80333919283aa828bbf8772240e0af5ae470b5",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureScrollIndicator_225dp_VARIANT_gestures-off": {
@@ -4540,7 +4540,7 @@
     "functionName": "GestureScrollIndicator",
     "module": "catalog-desktop",
     "renderBasename": "GestureScrollIndicator_240dp-7a3589c8.png",
-    "sha256": "99012d2a108b9004bfef346498740bcac6a7e019af52264ab7e906e180b75ddd",
+    "sha256": "81983b78cc6958cce1c41d756f9cfab8beafa33d650bc5ddf65b8293469d7268",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureScrollIndicator_240dp_VARIANT_gestures-off": {
@@ -4556,7 +4556,7 @@
     "functionName": "GestureVerticalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureVerticalPages_192dp-b7e2f452.png",
-    "sha256": "9aa65ac3c16755c6f8cd8369395d3a9dd82b67a1009288d756f275889164ecaf",
+    "sha256": "a23a2c9b9df354b92ed5e0c12b35e1e2480820dbb8a03b3d3363deb9fdfa6858",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureVerticalPages_192dp_VARIANT_gestures-off": {
@@ -4572,7 +4572,7 @@
     "functionName": "GestureVerticalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureVerticalPages_204dp-a5b9af58.png",
-    "sha256": "83ba17a91ab38c89c8fe73cdb24aed62422939a9fdcf5f87582f8df93aff4781",
+    "sha256": "97a919ce9506bb7afe3745d74ed50a99bfcc7936a5038a048fa0e8a5858cba85",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureVerticalPages_204dp_VARIANT_gestures-off": {
@@ -4588,7 +4588,7 @@
     "functionName": "GestureVerticalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureVerticalPages_216dp-8b467339.png",
-    "sha256": "8dc04ef16ce420d92471623dd258f85f8c6859496ff359186eb0db8aba50d33b",
+    "sha256": "51490ba05bb0228cbda9f80e6fe0c6e515cbc9c45ba7aad4f555b60179641935",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureVerticalPages_216dp_VARIANT_gestures-off": {
@@ -4604,7 +4604,7 @@
     "functionName": "GestureVerticalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureVerticalPages_225dp-4fca25ce.png",
-    "sha256": "b6c94151f0ab9770eaf863cb0300620c72f30d02872033567d1653752abe5bf4",
+    "sha256": "64cb3d13c79a57f4704469ea8d1b39ce15ac12b1a317c81562e5e82e16042f21",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureVerticalPages_225dp_VARIANT_gestures-off": {
@@ -4620,7 +4620,7 @@
     "functionName": "GestureVerticalPages",
     "module": "catalog-desktop",
     "renderBasename": "GestureVerticalPages_240dp-241b42ff.png",
-    "sha256": "ddc8bea24e4861983544bfcdde51acb23b10f4b0297fb6bed30720abee798a0e",
+    "sha256": "b3c6170801fd4632def806480dee36800eacefa67e31fce81ac14e53e50e04e7",
     "sourceFile": "../catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/OneHandedGestures.kt"
   },
   "catalog-desktop/ee.schimke.wearm3catalog.sections.OneHandedGesturesKt.GestureVerticalPages_240dp_VARIANT_gestures-off": {
