@@ -128777,7 +128777,7 @@
     "androidx.wear.compose:compose-material3"
   ],
   "renderer": "compose-preview 2.105.0",
-  "generatedAt": "2026-12-03T10:07:37.889Z",
+  "generatedAt": "2026-12-03T22:15:35.477Z",
   "display": {
     "surface": "dark",
     "hero": "Media/PlayerScreen"
@@ -128843,7 +128843,7 @@
   "uiBuilderGuidelinesFile": "ui-builder.guidelines.json",
   "uiBuilderRuntime": {
     "path": "ui-builder/runtime.zip",
-    "runtimeId": "wear-m3-p2-ef3f729904be",
+    "runtimeId": "wear-m3-p2-11a1028aeb15",
     "protocolVersion": 2,
     "integritySha256": "cd7b51d91216dcbbc4837326a8fcb6598c4392604effb461a7f1a4600ac018e8"
   },
