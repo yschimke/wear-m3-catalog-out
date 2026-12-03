@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-30T15:36:37.515Z",
+  "generatedAt": "2026-12-03T09:54:05.582Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/wear-m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "ef3f729904be73e3b701ca40cfd6d0ebd1750714",
+        "subject": "fix(deps): update wearcmp-port to 1.7.1-cmp03, CMP to 1.13.0, Compose BOM to 2026.12.00, and Kotlin to 2.5.0 (#994)",
+        "at": "2026-12-03T09:48:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f3a27580c3878583ddf63da678adde6cb1764d25",
+        "subject": "docs(agents): tell Codex review to ignore its own sandbox commit identity (#993)",
+        "at": "2026-12-03T08:21:04Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "06a11e68a49497e54b39e0c5defc0ebcf8259dd8",
         "subject": "fix(deps): update compose-ai-tools to v2.106.0 (#991)",
@@ -466,22 +482,6 @@
         "sha": "1295655b37ec90d16e46ddb263a2f9310aaab9df",
         "subject": "fix(deps): update compose-ai-tools to v2.98.0 (#933)",
         "at": "2026-11-18T04:30:31Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "699819bd95953fa536dddc309496250921f61efe",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-bom to v3.131.0 (#932)",
-        "at": "2026-11-17T21:35:21Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a585ecb3e8fd50e2ff630a0f485c484522068ff1",
-        "subject": "fix(deps): update compose-ai-tools to v2.96.0 (#931)",
-        "at": "2026-11-17T21:30:56Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
