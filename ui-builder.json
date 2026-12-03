@@ -11,7 +11,7 @@
     "record": {
         "file": "components.json",
         "schemaVersion": 2,
-        "components": 80
+        "components": 70
     },
     "statusSemantics": {
         "platform": "wear",
@@ -54,15 +54,6 @@
                 "Media controls"
             ],
             "components": {
-                "wear-m3/confirm-button": {
-                    "group": "Dialogs"
-                },
-                "wear-m3/dismiss-button": {
-                    "group": "Dialogs"
-                },
-                "wear-m3/alert-dialog-edge-button": {
-                    "group": "Dialogs"
-                },
                 "wear-m3/alert-dialog-content": {
                     "group": "Dialogs"
                 },
@@ -100,7 +91,7 @@
                     "group": "Cards"
                 },
                 "wear-m3/outlined-card": {
-                    "group": "Cards"
+                    "group": "Placeholders"
                 },
                 "wear-m3/title-card": {
                     "group": "Cards"
@@ -113,15 +104,6 @@
                 },
                 "wear-m3/circular-progress-indicator": {
                     "group": "Progress indicators"
-                },
-                "wear-m3/confirmation-dialog-content": {
-                    "group": "Dialogs"
-                },
-                "wear-m3/failure-confirmation-dialog-content": {
-                    "group": "Dialogs"
-                },
-                "wear-m3/success-confirmation-dialog-content": {
-                    "group": "Dialogs"
                 },
                 "wear-m3/date-picker": {
                     "group": "Pickers"
@@ -165,9 +147,6 @@
                 "wear-m3/list-sub-header": {
                     "group": "Text"
                 },
-                "wear-m3/open-on-phone-dialog-icon": {
-                    "group": "Dialogs"
-                },
                 "wear-m3/open-on-phone-dialog-content": {
                     "group": "Dialogs"
                 },
@@ -190,9 +169,6 @@
                     "group": "Pickers"
                 },
                 "wear-m3/picker-group-item": {
-                    "group": "Pickers"
-                },
-                "wear-m3/picker": {
                     "group": "Pickers"
                 },
                 "wear-m3/radio-button": {
@@ -223,12 +199,6 @@
                     "group": "Swipe to dismiss"
                 },
                 "wear-m3/swipe-to-reveal": {
-                    "group": "Swipe to reveal"
-                },
-                "wear-m3/primary-action-button": {
-                    "group": "Swipe to reveal"
-                },
-                "wear-m3/secondary-action-button": {
                     "group": "Swipe to reveal"
                 },
                 "wear-m3/split-switch-button": {
@@ -881,72 +851,6 @@
             }
         },
         "components": {
-            "wear-m3/confirm-button": {
-                "record": "catalog/androidx.wear.compose.material3.AlertDialogDefaults.ConfirmButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "wear-m3/dismiss-button": {
-                "record": "catalog/androidx.wear.compose.material3.AlertDialogDefaults.DismissButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "wear-m3/alert-dialog-edge-button": {
-                "record": "catalog/androidx.wear.compose.material3.AlertDialogDefaults.EdgeButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
             "wear-m3/alert-dialog-content": {
                 "record": "catalog/androidx.wear.compose.material3.AlertDialogKt.AlertDialogContent",
                 "catalogId": null,
@@ -1488,72 +1392,6 @@
             },
             "wear-m3/circular-progress-indicator": {
                 "record": "catalog/androidx.wear.compose.material3.CircularProgressIndicatorKt.CircularProgressIndicator",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "wear-m3/confirmation-dialog-content": {
-                "record": "catalog/androidx.wear.compose.material3.ConfirmationDialogKt.ConfirmationDialogContent",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "wear-m3/failure-confirmation-dialog-content": {
-                "record": "catalog/androidx.wear.compose.material3.ConfirmationDialogKt.FailureConfirmationDialogContent",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "wear-m3/success-confirmation-dialog-content": {
-                "record": "catalog/androidx.wear.compose.material3.ConfirmationDialogKt.SuccessConfirmationDialogContent",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -13491,28 +13329,6 @@
                 "shelfRole": null,
                 "exportProjection": null
             },
-            "wear-m3/open-on-phone-dialog-icon": {
-                "record": "catalog/androidx.wear.compose.material3.OpenOnPhoneDialogDefaults.Icon",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
             "wear-m3/open-on-phone-dialog-content": {
                 "record": "catalog/androidx.wear.compose.material3.OpenOnPhoneDialogKt.OpenOnPhoneDialogContent",
                 "catalogId": null,
@@ -13669,28 +13485,6 @@
             },
             "wear-m3/picker-group-item": {
                 "record": "catalog/androidx.wear.compose.material3.PickerGroupScope.PickerGroupItem",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "wear-m3/picker": {
-                "record": "catalog/androidx.wear.compose.material3.PickerKt.Picker",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -14049,50 +13843,6 @@
             },
             "wear-m3/swipe-to-reveal": {
                 "record": "catalog/androidx.wear.compose.material3.SwipeToRevealKt.SwipeToReveal",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "wear-m3/primary-action-button": {
-                "record": "catalog/androidx.wear.compose.material3.SwipeToRevealScope.PrimaryActionButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "wear-m3/secondary-action-button": {
-                "record": "catalog/androidx.wear.compose.material3.SwipeToRevealScope.SecondaryActionButton",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -15022,21 +14772,6 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/confirm-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/dismiss-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/alert-dialog-edge-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "wear-m3/alert-dialog-content",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
@@ -15102,21 +14837,6 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/confirmation-dialog-content",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/failure-confirmation-dialog-content",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/success-confirmation-dialog-content",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "wear-m3/fading-expanding-label",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
@@ -15153,11 +14873,6 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "wear-m3/linear-progress-indicator",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/open-on-phone-dialog-icon",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -15202,11 +14917,6 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/picker",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "wear-m3/split-radio-button",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
@@ -15243,16 +14953,6 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "wear-m3/swipe-to-reveal",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/primary-action-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "wear-m3/secondary-action-button",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -15339,6 +15039,16 @@
             "code": "component.policy.orphaned",
             "subject": "wear-m3/wear-screen",
             "message": "ui-builder.policy.json states a policy for \"wear-m3/wear-screen\", which joins no component in this record, so every field in it does nothing. Check its `record` canonicalId or its builder id against components.json."
+        },
+        {
+            "code": "component.policy.orphaned",
+            "subject": "wear-m3/alert-dialog-edge-button",
+            "message": "ui-builder.policy.json states a policy for \"wear-m3/alert-dialog-edge-button\", which joins no component in this record, so every field in it does nothing. Check its `record` canonicalId or its builder id against components.json."
+        },
+        {
+            "code": "component.policy.orphaned",
+            "subject": "wear-m3/open-on-phone-dialog-icon",
+            "message": "ui-builder.policy.json states a policy for \"wear-m3/open-on-phone-dialog-icon\", which joins no component in this record, so every field in it does nothing. Check its `record` canonicalId or its builder id against components.json."
         }
     ]
 }

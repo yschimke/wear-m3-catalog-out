@@ -11860,7 +11860,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 702,
       "sourceDirectory": "catalog",
-      "sourceFunction": "ImageBackgroundButton"
+      "sourceFunction": "ImageBackgroundButton",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "Button/Loading",
@@ -14250,7 +14257,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 869,
       "sourceDirectory": "catalog",
-      "sourceFunction": "LoadingButton"
+      "sourceFunction": "LoadingButton",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "ButtonGroup",
@@ -14651,7 +14665,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 285,
       "sourceDirectory": "catalog",
-      "sourceFunction": "OutlineCard"
+      "sourceFunction": "OutlineCard",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "TitleCard",
@@ -19294,7 +19315,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 490,
       "sourceDirectory": "catalog",
-      "sourceFunction": "TitledCard"
+      "sourceFunction": "TitledCard",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "AppCard",
@@ -22357,7 +22385,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 655,
       "sourceDirectory": "catalog",
-      "sourceFunction": "ApplicationCard"
+      "sourceFunction": "ApplicationCard",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "AlertDialog",
@@ -23867,7 +23902,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 246,
       "sourceDirectory": "catalog",
-      "sourceFunction": "AlertDialogSticker"
+      "sourceFunction": "AlertDialogSticker",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "OpenOnPhoneDialog",
@@ -62240,7 +62282,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 553,
       "sourceDirectory": "catalog",
-      "sourceFunction": "MediaShowPlaylistButton"
+      "sourceFunction": "MediaShowPlaylistButton",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "OneHandedGestureClickIndicator",
@@ -99113,7 +99162,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 109,
       "sourceDirectory": "catalog",
-      "sourceFunction": "CheckboxRow"
+      "sourceFunction": "CheckboxRow",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "SwitchButton",
@@ -99995,7 +100051,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 149,
       "sourceDirectory": "catalog",
-      "sourceFunction": "SwitchRow"
+      "sourceFunction": "SwitchRow",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "RadioButton",
@@ -100850,7 +100913,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 187,
       "sourceDirectory": "catalog",
-      "sourceFunction": "RadioRow"
+      "sourceFunction": "RadioRow",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "Shape/MaterialShapes",
@@ -122252,7 +122322,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 103,
       "sourceDirectory": "catalog",
-      "sourceFunction": "SwipeToRevealCard"
+      "sourceFunction": "SwipeToRevealCard",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "SwipeToReveal/Button",
@@ -123224,7 +123301,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 147,
       "sourceDirectory": "catalog",
-      "sourceFunction": "SwipeToRevealButton"
+      "sourceFunction": "SwipeToRevealButton",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "ListHeader",
@@ -128679,14 +128763,21 @@
       "sourceModule": ":catalog",
       "bodyLine": 367,
       "sourceDirectory": "catalog",
-      "sourceFunction": "TextToggle"
+      "sourceFunction": "TextToggle",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     }
   ],
   "library": [
     "androidx.wear.compose:compose-material3"
   ],
   "renderer": "compose-preview 2.105.0",
-  "generatedAt": "2026-11-30T15:50:15.474Z",
+  "generatedAt": "2026-12-03T10:07:37.889Z",
   "display": {
     "surface": "dark",
     "hero": "Media/PlayerScreen"
@@ -128752,9 +128843,9 @@
   "uiBuilderGuidelinesFile": "ui-builder.guidelines.json",
   "uiBuilderRuntime": {
     "path": "ui-builder/runtime.zip",
-    "runtimeId": "wear-m3-p2-06a11e68a494",
+    "runtimeId": "wear-m3-p2-ef3f729904be",
     "protocolVersion": 2,
-    "integritySha256": "f8926f458bb4422e764eb25de9748ee82ca803fb17a8ff8a5c82582e8b99865f"
+    "integritySha256": "cd7b51d91216dcbbc4837326a8fcb6598c4392604effb461a7f1a4600ac018e8"
   },
   "source": {
     "repo": "yschimke/wear-m3-catalog",

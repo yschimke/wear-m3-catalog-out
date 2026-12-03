@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":catalog"
   },
-  "generatedAt": "2026-11-30T15:50:36.666Z",
+  "generatedAt": "2026-12-03T10:07:58.949Z",
   "mappings": [
     {
       "componentId": "Auth/SignInButton",
@@ -331,21 +331,59 @@
     {
       "componentId": "Button/ImageBackground",
       "figmaLayerName": "Button/ImageBackground",
-      "componentName": "ImageBackgroundButton",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Buttons.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "ImageBackgroundButton",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/button-imagebackground.svg"
     },
     {
       "componentId": "Button/Loading",
       "figmaLayerName": "Button/Loading",
-      "componentName": "LoadingButton",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Buttons.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "LoadingButton",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/wear-m3-catalog/render/button-loading__ideal__default.svg"
     },
     {
@@ -409,41 +447,117 @@
     {
       "componentId": "Card/Outlined",
       "figmaLayerName": "Card/Outlined",
-      "componentName": "OutlineCard",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Cards.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "OutlineCard",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/wear-m3-catalog/render/card-outlined__ideal__default.svg"
     },
     {
       "componentId": "TitleCard",
       "figmaLayerName": "TitleCard",
-      "componentName": "TitledCard",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Cards.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "TitledCard",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/wear-m3-catalog/render/titlecard__ideal__default.svg"
     },
     {
       "componentId": "AppCard",
       "figmaLayerName": "AppCard",
-      "componentName": "ApplicationCard",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Cards.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "ApplicationCard",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/appcard.svg"
     },
     {
       "componentId": "AlertDialog",
       "figmaLayerName": "AlertDialog",
-      "componentName": "AlertDialogSticker",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/Dialogs.kt",
+      "componentName": "FullScreenSticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "AlertDialogSticker",
+      "codeSnippet": "FullScreenSticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.FullScreenSticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "typeFqn": "kotlin.Function1",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": "androidx.compose.foundation.layout.BoxScope",
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/wear-m3-catalog/render/alertdialog__ideal__default__192dp.svg"
     },
     {
@@ -1197,11 +1311,30 @@
     {
       "componentId": "Media/ShowPlaylistButton",
       "figmaLayerName": "Media/ShowPlaylistButton",
-      "componentName": "MediaShowPlaylistButton",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/androidMain/kotlin/ee/schimke/wearm3catalog/sections/MediaControls.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "MediaShowPlaylistButton",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/media-showplaylistbutton.svg"
     },
     {
@@ -1700,31 +1833,88 @@
     {
       "componentId": "CheckboxButton",
       "figmaLayerName": "CheckboxButton",
-      "componentName": "CheckboxRow",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/SelectionButtons.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "CheckboxRow",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/wear-m3-catalog/render/checkboxbutton__ideal__default.svg"
     },
     {
       "componentId": "SwitchButton",
       "figmaLayerName": "SwitchButton",
-      "componentName": "SwitchRow",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/SelectionButtons.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "SwitchRow",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/switchbutton.svg"
     },
     {
       "componentId": "RadioButton",
       "figmaLayerName": "RadioButton",
-      "componentName": "RadioRow",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/SelectionButtons.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "RadioRow",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/radiobutton.svg"
     },
     {
@@ -1846,21 +2036,59 @@
     {
       "componentId": "SwipeToReveal/Card",
       "figmaLayerName": "SwipeToReveal/Card",
-      "componentName": "SwipeToRevealCard",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/SwipeToReveal.kt",
+      "componentName": "FullScreenSticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "SwipeToRevealCard",
+      "codeSnippet": "FullScreenSticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.FullScreenSticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "typeFqn": "kotlin.Function1",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": "androidx.compose.foundation.layout.BoxScope",
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/wear-m3-catalog/render/swipetoreveal-card__ideal__default__192dp.svg"
     },
     {
       "componentId": "SwipeToReveal/Button",
       "figmaLayerName": "SwipeToReveal/Button",
-      "componentName": "SwipeToRevealButton",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/SwipeToReveal.kt",
+      "componentName": "FullScreenSticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "SwipeToRevealButton",
+      "codeSnippet": "FullScreenSticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.FullScreenSticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "BoxScope.() -> Unit",
+          "typeFqn": "kotlin.Function1",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": "androidx.compose.foundation.layout.BoxScope",
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/wear-m3-catalog/render/swipetoreveal-button__ideal__default__192dp.svg"
     },
     {
@@ -2098,11 +2326,30 @@
     {
       "componentId": "TextToggleButton",
       "figmaLayerName": "TextToggleButton",
-      "componentName": "TextToggle",
-      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/sections/ToggleButtons.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/wear-m3-catalog/blob/main/catalog/src/commonMain/kotlin/ee/schimke/wearm3catalog/CatalogTheme.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "TextToggle",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.wearm3catalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "https://preview.coo.ee/wear-m3-catalog/render/texttogglebutton__ideal__default.svg"
     }
   ]

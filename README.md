@@ -46,7 +46,7 @@ customising the live render are two ends of one workflow.
 | Library | `androidx.wear.compose:compose-material3` |
 | Renderer | compose-preview 2.105.0 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-11-30 |
+| Generated | 2026-12-03 |
 
 ## Components by group
 
