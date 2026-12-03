@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-03T09:54:05.582Z",
+  "generatedAt": "2026-12-03T22:04:50.357Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/wear-m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "11a1028aeb15fd9c1f37480fcbc53664a2d18adc",
+        "subject": "chore(deps): update dependency yschimke/compose-ui-builder to v3.162.0 (#995)",
+        "at": "2026-12-03T21:57:50Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "ef3f729904be73e3b701ca40cfd6d0ebd1750714",
         "subject": "fix(deps): update wearcmp-port to 1.7.1-cmp03, CMP to 1.13.0, Compose BOM to 2026.12.00, and Kotlin to 2.5.0 (#994)",
@@ -474,14 +482,6 @@
         "sha": "e35a90e2673dfabe5b17b4a2cea4fe2706abb219",
         "subject": "fix(deps): update compose-ai-tools to v2.98.2 (#934)",
         "at": "2026-11-18T10:44:16Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1295655b37ec90d16e46ddb263a2f9310aaab9df",
-        "subject": "fix(deps): update compose-ai-tools to v2.98.0 (#933)",
-        "at": "2026-11-18T04:30:31Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
