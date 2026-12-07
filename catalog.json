@@ -460,7 +460,7 @@
   "uiBuilderGuidelinesFile": "ui-builder.guidelines.json",
   "uiBuilderRuntime": {
     "path": "ui-builder/runtime.zip",
-    "runtimeId": "wear-m3-typed-pilot-fae118b96254",
+    "runtimeId": "wear-m3-typed-pilot-0349cb139b0b",
     "protocolVersion": 2,
     "integritySha256": "f3375323285243e3658f109e7b8f7e94897a36dbff349bce2b5fcd44d2098864"
   }
