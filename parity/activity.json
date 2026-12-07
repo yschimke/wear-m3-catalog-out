@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-04T04:01:00.372Z",
+  "generatedAt": "2026-12-07T01:35:06.110Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/wear-m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "fcad6a4fe49a51accdb9b2993dc7ea4536c4a772",
+        "subject": "chore(deps): update compose-ai-tools to v2.109.1 (#1000)",
+        "at": "2026-12-07T01:29:03Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8aad37bd2d5b90785fec9794d775f38826df5e09",
+        "subject": "chore(deps): update dependency yschimke/compose-ui-builder to v3.163.0 (#1002)",
+        "at": "2026-12-07T01:28:15Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b8ff0d3782c22d5acd95102bdb80328f73245267",
+        "subject": "chore(deps): update plugin org.jetbrains.compose to v1.13.0 (#997)",
+        "at": "2026-12-04T03:55:38Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "e795fba33712cbe91b9580e64d196e7630abf8b7",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.47.0 (#979)",
@@ -458,30 +482,6 @@
         "sha": "f2d7292e4b082185d4d90f4b4d61cf33a8cfe8a7",
         "subject": "chore(deps): update dependency yschimke/compose-ui-builder to v3.139.0 (#941)",
         "at": "2026-11-19T16:35:45Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "4f9624e9e4f31d8385f52af7a1b787f6f1704a97",
-        "subject": "fix(deps): update compose-ai-tools to v2.101.0 (#939)",
-        "at": "2026-11-19T06:06:44Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0b18b6203e2c8a49c90b4f9ef0d8ed99b28ed981",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-bom to v3.137.0 (#940)",
-        "at": "2026-11-19T06:05:19Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "329ed8f83829b27daf1e9d6a12a660978a6c1f2f",
-        "subject": "chore(deps): update dependency yschimke/compose-ui-builder to v3.137.0 (#938)",
-        "at": "2026-11-19T05:57:48Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
