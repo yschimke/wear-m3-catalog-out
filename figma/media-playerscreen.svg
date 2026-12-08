@@ -14,44 +14,44 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="384" height="384" fill="#000000"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
-            <image href="media-playerscreen.figma-raster/902.png" x="0" y="0" width="384" height="384"/>
+      <g id="Box">
+        <g id="Box">
+          <g id="Box">
+            <image href="media-playerscreen.figma-raster/872.png" x="0" y="0" width="384" height="384"/>
           </g>
-          <g id="ReusableComposeNode">
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
+          <g id="Column">
+            <g id="Column">
+              <g id="BasicText">
                 <text x="103" y="86.76" font-size="32" font-family="Roboto Flex" font-weight="550" letter-spacing="0.8" style="font-variation-settings:&apos;wght&apos; 550.0" fill="#F6EDFF">Song Name</text>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="BasicText">
                 <text x="192" y="124.04" font-size="28" font-family="Roboto Flex" font-weight="450" letter-spacing="0.8" style="font-variation-settings:&apos;wght&apos; 450.0" text-anchor="middle" fill="#F6EDFF">Artist name</text>
               </g>
             </g>
-            <g id="ReusableComposeNode">
+            <g id="ButtonGroup">
               <clipPath id="clip-0"><rect x="28" y="152" width="80" height="96" rx="40" ry="40"/></clipPath>
-              <g id="ReusableComposeNode">
-                <image href="media-playerscreen.figma-raster/912.png" x="28" y="152" width="80" height="96" clip-path="url(#clip-0)"/>
+              <g id="Box">
+                <image href="media-playerscreen.figma-raster/882.png" x="28" y="152" width="80" height="96" clip-path="url(#clip-0)"/>
                 <g clip-path="url(#clip-0)">
-                  <g id="ReusableComposeNode">
+                  <g id="Box">
                     <g transform="translate(44 176) scale(0.05 0.05)">
                       <path d="M220 680 L220 280 Q 220 263 231.5 251.5 Q 243 240 260 240 Q 277 240 288.5 251.5 Q 300 263 300 280 L300 680 Q 300 697 288.5 708.5 Q 277 720 260 720 Q 243 720 231.5 708.5 Q 220 697 220 680 Z M678 679 L430 513 Q 421 507 416.5 498.5 Q 412 490 412 480 Q 412 470 416.5 461.5 Q 421 453 430 447 L678 281 Q 683 277 689 276 Q 695 275 700 275 Q 716 275 728 286 Q 740 297 740 315 L740 645 Q 740 663 728 674 Q 716 685 700 685 Q 695 685 689 684 Q 683 683 678 679 Z M660 480 L660 480 L660 480 Z M660 570 L660 390 L524 480 L660 570 Z" fill="#210F48"/>
                     </g>
                   </g>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+              <g id="Box">
+                <g id="Spacer">
                   <g transform="translate(128 136) scale(1 1)">
                     <path d="M8.81,40.46 A60,60 0 0 1 58.67,4.24" fill="none" stroke="#DEE0FF" stroke-opacity="0.3" stroke-width="8" stroke-linecap="round"/>
                     <path d="M69.33,4.24 A60,60 0 1 1 5.51,50.6" fill="none" stroke="#BAC3FF" stroke-width="8" stroke-linecap="round"/>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <rect x="128" y="136" width="128" height="128" rx="64" ry="64" fill="#E9DDFF"/>
-                  <g id="ReusableComposeNode" data-material-icon="pause" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/pause/v1/24px.svg">
+                  <g id="Box" data-material-icon="pause" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/pause/v1/24px.svg">
                     <g transform="translate(160 168) scale(2.66 2.66)">
                       <use href="#material-icon-materialiconsround-pause" xlink:href="#material-icon-materialiconsround-pause"/>
                     </g>
@@ -59,10 +59,10 @@
                 </g>
               </g>
               <clipPath id="clip-1"><rect x="276" y="152" width="80" height="96" rx="40" ry="40"/></clipPath>
-              <g id="ReusableComposeNode">
-                <image href="media-playerscreen.figma-raster/918.png" x="276" y="152" width="80" height="96" clip-path="url(#clip-1)"/>
+              <g id="Box">
+                <image href="media-playerscreen.figma-raster/888.png" x="276" y="152" width="80" height="96" clip-path="url(#clip-1)"/>
                 <g clip-path="url(#clip-1)">
-                  <g id="ReusableComposeNode">
+                  <g id="Box">
                     <g transform="translate(292 176) scale(0.05 0.05)">
                       <path d="M660 680 L660 280 Q 660 263 671.5 251.5 Q 683 240 700 240 Q 717 240 728.5 251.5 Q 740 263 740 280 L740 680 Q 740 697 728.5 708.5 Q 717 720 700 720 Q 683 720 671.5 708.5 Q 660 697 660 680 Z M220 645 L220 315 Q 220 297 232 286 Q 244 275 260 275 Q 265 275 271 276 Q 277 277 282 281 L530 447 Q 539 453 543.5 461.5 Q 548 470 548 480 Q 548 490 543.5 498.5 Q 539 507 530 513 L282 679 Q 277 683 271 684 Q 265 685 260 685 Q 244 685 232 674 Q 220 663 220 645 Z M300 480 L300 480 L300 480 Z M300 570 L436 480 L300 390 L300 570 Z" fill="#210F48"/>
                     </g>
@@ -70,28 +70,28 @@
                 </g>
               </g>
             </g>
-            <g id="ReusableComposeNode">
-              <g id="ReusableComposeNode">
-                <g id="ReusableComposeNode">
+            <g id="Row">
+              <g id="Box">
+                <g id="Box">
                   <rect x="80" y="292" width="88" height="64" rx="32" ry="32" fill="#F6EDFF" fill-opacity="0.23"/>
-                  <g id="ReusableComposeNode">
+                  <g id="Box">
                     <g transform="translate(100 300) scale(0.05 0.05)">
                       <path d="M280 840 L200 840 Q 167 840 143.5 816.5 Q 120 793 120 760 L120 480 Q 120 405 148.5 339.5 Q 177 274 225.5 225.5 Q 274 177 339.5 148.5 Q 405 120 480 120 Q 555 120 620.5 148.5 Q 686 177 734.5 225.5 Q 783 274 811.5 339.5 Q 840 405 840 480 L840 760 Q 840 793 816.5 816.5 Q 793 840 760 840 L680 840 Q 647 840 623.5 816.5 Q 600 793 600 760 L600 600 Q 600 567 623.5 543.5 Q 647 520 680 520 L760 520 L760 480 Q 760 363 678.5 281.5 Q 597 200 480 200 Q 363 200 281.5 281.5 Q 200 363 200 480 L200 520 L280 520 Q 313 520 336.5 543.5 Q 360 567 360 600 L360 760 Q 360 793 336.5 816.5 Q 313 840 280 840 Z M280 600 L200 600 L200 760 Q 200 760 200 760 Q 200 760 200 760 L280 760 Q 280 760 280 760 Q 280 760 280 760 L280 600 Q 280 600 280 600 Q 280 600 280 600 Z M680 600 L680 760 Q 680 760 680 760 Q 680 760 680 760 L760 760 Q 760 760 760 760 Q 760 760 760 760 L760 600 L680 600 Q 680 600 680 600 Q 680 600 680 600 Z M280 600 Q 280 600 280 600 Q 280 600 280 600 L280 600 Q 280 600 280 600 Q 280 600 280 600 L200 600 Q 200 600 200 600 Q 200 600 200 600 L200 600 L280 600 Z M680 600 Q 680 600 680 600 Q 680 600 680 600 L760 600 L760 600 Q 760 600 760 600 Q 760 600 760 600 L680 600 Q 680 600 680 600 Q 680 600 680 600 Z" fill="#F6EDFF"/>
                     </g>
                   </g>
                 </g>
-                <g id="ReusableComposeNode">
+                <g id="Box">
                   <path d="M168,292.78 L169.49,292.95 L170.91,293.43 L172.19,294.21 L173.34,295.23 L174.62,296.06 L176.04,296.59 L177.56,296.85 L178.99,297.32 L180.27,298.08 L181.37,299.11 L182.22,300.35 L182.77,301.75 L183.01,303.22 L182.95,304.75 L183.04,306.25 L183.45,307.69 L184.16,309.04 L184.75,310.43 L185.02,311.9 L184.96,313.4 L184.58,314.86 L183.89,316.2 L182.94,317.34 L181.73,318.28 L180.55,319.25 L179.62,320.45 L178.98,321.84 L178.29,323.2 L177.36,324.36 L176.17,325.3 L174.82,325.95 L173.36,326.3 L171.87,326.32 L170.38,326.0 L168.91,325.64 L167.41,325.61 L165.94,325.9 L164.45,326.28 L162.97,326.33 L161.48,326.05 L160.1,325.46 L158.88,324.59 L157.88,323.48 L157.14,322.16 L156.54,320.74 L155.67,319.5 L154.54,318.47 L153.3,317.57 L152.29,316.47 L151.54,315.16 L151.09,313.73 L150.96,312.24 L151.15,310.75 L151.67,309.34 L152.41,308.0 L152.89,306.58 L153.06,305.09 L152.97,303.56 L153.13,302.07 L153.62,300.65 L154.41,299.37 L155.45,298.29 L156.71,297.46 L158.1,296.93 L159.62,296.66 L161.07,296.2 L162.38,295.44 L163.54,294.42 L164.78,293.58 L166.18,293.02 L167.66,292.79 Z" fill="#D0BCFF"/>
-                  <g id="ReusableComposeNode" data-material-icon="volume_up" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/volume_up/v1/24px.svg" data-material-icon-auto-mirrored="true">
+                  <g id="Box" data-material-icon="volume_up" data-material-icon-style="Rounded" data-material-icon-url="https://fonts.gstatic.com/s/i/materialiconsround/volume_up/v1/24px.svg" data-material-icon-auto-mirrored="true">
                     <g transform="translate(154 296) scale(1.16 1.16)">
                       <use href="#material-icon-materialiconsround-volume_up" xlink:href="#material-icon-materialiconsround-volume_up"/>
                     </g>
                   </g>
                 </g>
               </g>
-              <g id="ReusableComposeNode">
+              <g id="Box">
                 <rect x="216" y="292" width="88" height="64" rx="32" ry="32" fill="#F6EDFF" fill-opacity="0.23"/>
-                <g id="ReusableComposeNode" data-material-icon="more_vert" data-material-icon-style="Filled" data-material-icon-url="https://fonts.gstatic.com/s/i/materialicons/more_vert/v1/24px.svg">
+                <g id="Box" data-material-icon="more_vert" data-material-icon-style="Filled" data-material-icon-url="https://fonts.gstatic.com/s/i/materialicons/more_vert/v1/24px.svg">
                   <g transform="translate(236 300) scale(2 2)">
                     <use href="#material-icon-materialicons-more_vert" xlink:href="#material-icon-materialicons-more_vert"/>
                   </g>
@@ -100,9 +100,9 @@
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="CurvedLayout">
           <path id="curve-c0" d="M 152.44 37.22 A 159.74 159.74 0 0 1 231.55 37.22" fill="none"/><text font-size="30" font-family="Roboto Flex" font-weight="599" fill="#C6C6C7" dominant-baseline="alphabetic"><textPath href="#curve-c0" startOffset="50%" text-anchor="middle">10:10</textPath></text>
-          <g id="ReusableComposeNode">
+          <g id="Box">
           </g>
         </g>
       </g>

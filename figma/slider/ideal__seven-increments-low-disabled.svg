@@ -2,7 +2,7 @@
 <g transform="translate(0, 0)">
   <g id="Root">
     <clipPath id="clip-0"><rect x="0" y="0" width="360" height="104" rx="52" ry="52"/></clipPath>
-    <g id="ReusableComposeNode">
+    <g id="SubcomposeLayout">
       <g clip-path="url(#clip-0)">
         <g id="Row">
             <rect x="0" y="0" width="360" height="104" fill="#332E3C"/>
@@ -12,7 +12,7 @@
             </g>
           </g>
           <g id="BoxKt">
-            <image href="ideal__seven-increments-low-disabled.figma-raster/3141.png" x="96" y="40" width="168" height="24"/>
+            <image href="ideal__seven-increments-low-disabled.figma-raster/3111.png" x="96" y="40" width="168" height="24"/>
           </g>
           <g id="BoxKt">
             <g transform="translate(288 28) scale(0.05 0.05)">

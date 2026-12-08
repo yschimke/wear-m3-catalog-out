@@ -3,11 +3,11 @@
 <clipPath id="deviceRound"><circle cx="240" cy="240" r="240"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="480" height="480" fill="#000000"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+      <g id="Box">
+        <g id="Box">
+          <g id="SubcomposeLayout">
             <g id="Row" opacity="0.51">
               <rect x="201" y="-44" width="78" height="64" rx="31.79" ry="31.79" fill="#E9DDFF"/>
               <g opacity="0.51">
@@ -25,7 +25,7 @@
               </g>
             </g>
             <g id="Row">
-              <image href="ideal__default__240dp.figma-raster/859.png" x="203" y="123" width="75" height="94"/>
+              <image href="ideal__default__240dp.figma-raster/834.png" x="203" y="123" width="75" height="94"/>
             </g>
             <g id="Row">
               <rect x="176" y="226" width="129" height="104" rx="52" ry="52" fill="#E9DDFF"/>
@@ -42,7 +42,7 @@
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
             <g transform="translate(458 184) scale(1 1)">
               <path d="M6.78,7.27 A230,230 0 0 1 11.55,70.37" fill="none" stroke="#2F3131" stroke-width="12" stroke-linecap="round"/>
               <path d="M9.79,87.82 A230,230 0 0 1 6.78,104.73" fill="none" stroke="#C6C6C7" stroke-width="12" stroke-linecap="round"/>
@@ -50,9 +50,9 @@
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="CurvedLayout">
           <path id="curve-c0" d="M 220.02 -29.93 A 103.87 103.87 0 0 1 259.97 -29.93" fill="none"/><text font-size="15" font-family="Roboto Flex" font-weight="599" fill="#C6C6C7" dominant-baseline="alphabetic"><textPath href="#curve-c0" startOffset="50%" text-anchor="middle">10:10</textPath></text>
-          <g id="ReusableComposeNode">
+          <g id="Box">
           </g>
         </g>
       </g>

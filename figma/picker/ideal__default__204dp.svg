@@ -2,10 +2,10 @@
 <clipPath id="deviceRound"><circle cx="204" cy="204" r="204"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="408" height="408" fill="#000000"/>
-      <g id="ReusableComposeNode">
-        <image href="ideal__default__204dp.figma-raster/2675.png" x="157" y="0" width="94" height="408"/>
+      <g id="SubcomposeLayout">
+        <image href="ideal__default__204dp.figma-raster/2695.png" x="157" y="0" width="94" height="408"/>
       </g>
     </g>
   </g>

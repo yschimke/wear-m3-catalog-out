@@ -3,11 +3,11 @@
 <clipPath id="deviceRound"><circle cx="192" cy="192" r="192"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="384" height="384" fill="#000000"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+      <g id="Box">
+        <g id="Box">
+          <g id="SubcomposeLayout">
             <g id="Row" opacity="0.52">
               <rect x="138" y="-57" width="109" height="74" rx="37.12" ry="37.12" fill="#E9DDFF"/>
               <g opacity="0.52">
@@ -17,7 +17,7 @@
               </g>
             </g>
             <g id="Row">
-              <image href="fastscrollingtransforminglazycolumn.figma-raster/497.png" x="156" y="27" width="73" height="92"/>
+              <image href="fastscrollingtransforminglazycolumn.figma-raster/467.png" x="156" y="27" width="73" height="92"/>
             </g>
             <g id="Row">
               <rect x="128" y="128" width="129" height="104" rx="52" ry="52" fill="#E9DDFF"/>
@@ -34,7 +34,7 @@
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Box">
             <g transform="translate(363 137) scale(1 1)">
               <path d="M5.41,6.33 A183,183 0 0 1 11.38,70.01" fill="none" stroke="#2F3131" stroke-width="10" stroke-linecap="round"/>
               <path d="M9.45,85.47 A183,183 0 0 1 5.41,103.67" fill="none" stroke="#C6C6C7" stroke-width="10" stroke-linecap="round"/>
@@ -42,9 +42,9 @@
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="CurvedLayout">
           <path id="curve-c0" d="M 172.22 -29.38 A 79.87 79.87 0 0 1 211.77 -29.38" fill="none"/><text font-size="15" font-family="Roboto Flex" font-weight="599" fill="#C6C6C7" dominant-baseline="alphabetic"><textPath href="#curve-c0" startOffset="50%" text-anchor="middle">10:10</textPath></text>
-          <g id="ReusableComposeNode">
+          <g id="Box">
           </g>
         </g>
       </g>
