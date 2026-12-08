@@ -2,8 +2,8 @@
 <clipPath id="deviceRound"><circle cx="225" cy="225" r="225"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <image href="circularprogressindicator-indeterminateprogressindicatorsample.figma-raster/313.png" x="201" y="201" width="48" height="48"/>
+    <g id="Spacer">
+      <image href="circularprogressindicator-indeterminateprogressindicatorsample.figma-raster/174.png" x="201" y="201" width="48" height="48"/>
     </g>
   </g>
 </g>

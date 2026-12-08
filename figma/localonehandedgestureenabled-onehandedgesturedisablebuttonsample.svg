@@ -3,19 +3,19 @@
 <clipPath id="deviceRound"><circle cx="225" cy="225" r="225"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <g id="ReusableComposeNode">
-        <image href="localonehandedgestureenabled-onehandedgesturedisablebuttonsample.figma-raster/25.png" x="37" y="115" width="377" height="104"/>
+    <g id="Column">
+      <g id="Row">
+        <image href="localonehandedgestureenabled-onehandedgesturedisablebuttonsample.figma-raster/211.png" x="37" y="115" width="377" height="104"/>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Spacer">
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Row">
         <rect x="78" y="231" width="295" height="104" rx="52" ry="52" fill="#E9DDFF"/>
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+        <g id="OneHandedGestureClickIndicator">
+          <g id="BasicText">
             <text x="106" y="293.35" font-size="30" font-family="Roboto Flex" font-weight="500" letter-spacing="0.8" style="font-variation-settings:&apos;wdth&apos; 110.0,&apos;wght&apos; 500.0" fill="#210F48">Gestured 0 times</text>
           </g>
-          <g id="ReusableComposeNode">
+          <g id="Image">
             <g transform="translate(189 247) scale(2 2)">
               <path d="M-2 -4.58 C 0.96 -8.38 5.49 -10.17 7 -10.45 C 8.82 -10.87 10.72 -11.07 12.47 -10.91 C 13.41 -10.82 14.65 -10.74 15.15 -9.86 C 15.66 -8.98 15.67 -8.28 14.92 -7.6 C 14.47 -7.29 13.54 -7.06 13.04 -7.07 C 11.04 -7.14 7.57 -6.65 5.04 -4.83 C 3.65 -3.84 2.02 -2.15 1.74 -0.4 C 1.32 2.16 2.28 3.98 3.66 4.57 C 5.9 5.53 10.1 2.87 12.29 3.93 C 12.64 4.1 13.11 4.57 13.23 4.99 C 13.84 7.21 11.15 7.5 9.93 7.89 C 8.53 8.35 6.65 9.67 4.17 10.85 C 2.19 11.78 -0.2 12.6 -2.69 12.71 C -4.31 12.77 -5.97 12.54 -7.58 11.84 M-5.12 -7.51 C -2.05 -10.56 3.77 -15.11 9.72 -11.2 M0.99 -12.01 C -1.14 -12.35 -3.7 -13.14 -7.61 -10.01 C -8.75 -9.1 -10.69 -7.01 -12.01 -3.14 C -13.33 0.73 -13.74 2.77 -15.15 4.67" transform="translate(18 18) scale(0.01 0.01) scale(100 100)" fill="none" stroke="#210F48" stroke-width="2"/>
             </g>

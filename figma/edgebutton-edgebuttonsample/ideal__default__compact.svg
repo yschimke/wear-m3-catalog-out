@@ -3,12 +3,12 @@
 <clipPath id="deviceRound"><circle cx="225" cy="225" r="225"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <g id="ReusableComposeNode">
+    <g id="Column">
+      <g id="BasicText">
         <text font-size="28" font-family="Roboto, sans-serif" fill="#FFFFFF"><tspan x="47" y="158" textLength="356" lengthAdjust="spacing">EdgeButton hugs the bottom</tspan><tspan x="98" y="191" textLength="254" lengthAdjust="spacing">of the curved screen</tspan></text>
       </g>
-      <g id="ReusableComposeNode">
-        <image href="ideal__default__compact.figma-raster/266.png" x="40" y="304" width="370" height="140"/>
+      <g id="Row">
+        <image href="ideal__default__compact.figma-raster/1067.png" x="40" y="304" width="370" height="140"/>
       </g>
     </g>
   </g>

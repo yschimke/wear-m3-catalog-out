@@ -3,13 +3,13 @@
 <clipPath id="deviceRound"><circle cx="225" cy="225" r="225"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
+    <g id="Box">
         <rect x="0" y="0" width="450" height="450" fill="#000000"/>
-      <g id="ReusableComposeNode">
-        <g id="ReusableComposeNode">
-          <g id="ReusableComposeNode">
+      <g id="Box">
+        <g id="Box">
+          <g id="SubcomposeLayout">
             <g id="Row">
-              <image href="ideal__default__compact.figma-raster/462.png" x="110" y="48" width="230" height="88"/>
+              <image href="ideal__default__compact.figma-raster/489.png" x="110" y="48" width="230" height="88"/>
             </g>
             <g id="Column">
               <rect x="24" y="145" width="402" height="280" rx="52" ry="52" fill="#332E3C"/>
@@ -36,8 +36,8 @@
               </g>
             </g>
           </g>
-          <g id="ReusableComposeNode" opacity="0.47">
-            <g id="ReusableComposeNode">
+          <g id="Box" opacity="0.47">
+            <g id="Box">
               <g transform="translate(428 169) scale(1 1)">
                 <path d="M4.27,-1.13 A0,0 0 1 0 4.27,-1.13 A0,0 0 1 0 4.27,-1.13 Z" fill="none"/>
                 <path d="M6.43,7.36 A215,215 0 0 1 11.35,39.27" fill="none" stroke="#C6C6C7" stroke-width="12" stroke-linecap="round"/>
@@ -46,9 +46,9 @@
             </g>
           </g>
         </g>
-        <g id="ReusableComposeNode">
+        <g id="CurvedLayout">
           <path id="curve-c0" d="M 185.14 36.41 A 192.74 192.74 0 0 1 264.85 36.41" fill="none"/><text font-size="30" font-family="Roboto Flex" font-weight="599" fill="#C6C6C7" dominant-baseline="alphabetic"><textPath href="#curve-c0" startOffset="50%" text-anchor="middle">10:10</textPath></text>
-          <g id="ReusableComposeNode">
+          <g id="Box">
           </g>
         </g>
       </g>

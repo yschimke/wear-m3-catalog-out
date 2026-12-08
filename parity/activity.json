@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-07T07:17:16.224Z",
+  "generatedAt": "2026-12-08T13:17:32.129Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/wear-m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "80ba9b634c4f5a153df28e1f63ea2314dbba9554",
+        "subject": "fix(deps): update compose-ai-tools (#1004)",
+        "at": "2026-12-08T13:12:23Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8f8a7c24e93a5f8ea0fdb839e0d8b0825d8fdd89",
+        "subject": "chore(deps): update dependency yschimke/compose-ui-builder to v3.164.0 (#1005)",
+        "at": "2026-12-08T13:03:50Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "0349cb139b0b1ecd26882cd5a7e92e0d757d9ea6",
         "subject": "fix(deps): update compose-ai-tools to v2.109.1 (#1003)",
@@ -466,22 +482,6 @@
         "sha": "0b141889877383adfd7d829966042b683c190f76",
         "subject": "fix(deps): update compose-ai-tools (#945)",
         "at": "2026-11-20T05:38:11Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "40d33476b4323fe708b684d701149bf554872e84",
-        "subject": "chore(deps): update dependency yschimke/compose-ui-builder to v3.141.0 (#946)",
-        "at": "2026-11-20T05:32:16Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1c0ab5c0ae007e06b5799f5b5adb9a9554d7f0a1",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-bom to v3.139.0 (#944)",
-        "at": "2026-11-19T16:43:38Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []

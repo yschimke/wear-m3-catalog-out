@@ -2,13 +2,13 @@
 <clipPath id="deviceRound"><circle cx="225" cy="225" r="225"/></clipPath>
 <g transform="translate(0, 0)" clip-path="url(#deviceRound)">
   <g id="Root">
-    <g id="ReusableComposeNode">
-      <g id="ReusableComposeNode">
+    <g id="Column">
+      <g id="Row">
         <image href="ideal__default__compact.figma-raster/130.png" x="0" y="0" width="448" height="104"/>
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Spacer">
       </g>
-      <g id="ReusableComposeNode">
+      <g id="Row">
         <image href="ideal__default__compact.figma-raster/144.png" x="0" y="112" width="448" height="104"/>
       </g>
     </g>
