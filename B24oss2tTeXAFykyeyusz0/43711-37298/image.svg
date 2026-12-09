@@ -4,10 +4,10 @@
 <g clip-path="url(#clip0_43711_37298)">
 <rect opacity="0.3" x="48" y="24" width="76" height="4" rx="2" fill="black"/>
 <g clip-path="url(#clip1_43711_37298)">
-<path d="M44 26H46" stroke="#E9DDFF" stroke-width="12" stroke-linecap="square"/>
-<path d="M46 20H40V32H46V20ZM57.4286 32C60.7423 32 63.4286 29.3137 63.4286 26C63.4286 22.6863 60.7423 20 57.4286 20V32ZM46 32H57.4286V20H46V32Z" fill="#E9DDFF"/>
-<path d="M57.4286 26H68.8572" stroke="#E9DDFF" stroke-width="12" stroke-linecap="round"/>
-<path d="M68.8572 26H80.2857" stroke="#E9DDFF" stroke-width="12" stroke-linecap="round"/>
+<path d="M44 26H46" stroke-width="12" stroke-linecap="square" stroke="#E9DDFF"/>
+<path d="M46 20H40V32H46V26V20ZM57.4286 32C60.7423 32 63.4286 29.3137 63.4286 26C63.4286 22.6863 60.7423 20 57.4286 20V26V32ZM46 26V32H57.4286V26V20H46V26Z" fill="#E9DDFF"/>
+<path d="M57.4286 26H68.8572" stroke-width="12" stroke-linecap="round" stroke="#E9DDFF"/>
+<path d="M68.8572 26H80.2857" stroke-width="12" stroke-linecap="round" stroke="#E9DDFF"/>
 </g>
 <g clip-path="url(#clip2_43711_37298)">
 <circle cx="57.4286" cy="26" r="2" fill="#4D3D76"/>

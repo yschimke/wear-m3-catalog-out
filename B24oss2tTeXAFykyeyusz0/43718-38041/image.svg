@@ -4,9 +4,9 @@
 <g clip-path="url(#clip0_43718_38041)">
 <rect opacity="0.3" x="48" y="24" width="76" height="4" rx="2" fill="black"/>
 <g clip-path="url(#clip1_43718_38041)">
-<path d="M44 26H46" stroke="#615D67" stroke-width="12" stroke-linecap="square"/>
-<path d="M46 26H66" stroke="#615D67" stroke-width="12" stroke-linecap="round"/>
-<path d="M66 20H60V32H66V20ZM86 32C89.3137 32 92 29.3137 92 26C92 22.6863 89.3137 20 86 20V32ZM66 32H86V20H66V32Z" fill="#615D67"/>
+<path d="M44 26H46" stroke-width="12" stroke-linecap="square" stroke="#615D67"/>
+<path d="M46 26H66" stroke-width="12" stroke-linecap="round" stroke="#615D67"/>
+<path d="M66 20H60V32H66V26V20ZM86 32C89.3137 32 92 29.3137 92 26C92 22.6863 89.3137 20 86 20V26V32ZM66 26V32H86V26V20H66V26Z" fill="#615D67"/>
 </g>
 <g clip-path="url(#clip2_43718_38041)">
 <circle cx="66" cy="26" r="2" fill="#332E3C"/>
