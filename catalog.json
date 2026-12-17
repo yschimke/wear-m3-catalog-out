@@ -11860,14 +11860,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 702,
       "sourceDirectory": "catalog",
-      "sourceFunction": "ImageBackgroundButton",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "ImageBackgroundButton"
     },
     {
       "componentId": "Button/Loading",
@@ -14257,14 +14250,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 869,
       "sourceDirectory": "catalog",
-      "sourceFunction": "LoadingButton",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "LoadingButton"
     },
     {
       "componentId": "ButtonGroup",
@@ -14665,14 +14651,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 285,
       "sourceDirectory": "catalog",
-      "sourceFunction": "OutlineCard",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "OutlineCard"
     },
     {
       "componentId": "TitleCard",
@@ -19315,14 +19294,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 490,
       "sourceDirectory": "catalog",
-      "sourceFunction": "TitledCard",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "TitledCard"
     },
     {
       "componentId": "AppCard",
@@ -22385,14 +22357,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 655,
       "sourceDirectory": "catalog",
-      "sourceFunction": "ApplicationCard",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "ApplicationCard"
     },
     {
       "componentId": "AlertDialog",
@@ -23902,14 +23867,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 246,
       "sourceDirectory": "catalog",
-      "sourceFunction": "AlertDialogSticker",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "BoxScope.() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "AlertDialogSticker"
     },
     {
       "componentId": "OpenOnPhoneDialog",
@@ -62282,14 +62240,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 553,
       "sourceDirectory": "catalog",
-      "sourceFunction": "MediaShowPlaylistButton",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "MediaShowPlaylistButton"
     },
     {
       "componentId": "OneHandedGestureClickIndicator",
@@ -99162,14 +99113,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 109,
       "sourceDirectory": "catalog",
-      "sourceFunction": "CheckboxRow",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "CheckboxRow"
     },
     {
       "componentId": "SwitchButton",
@@ -100051,14 +99995,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 149,
       "sourceDirectory": "catalog",
-      "sourceFunction": "SwitchRow",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "SwitchRow"
     },
     {
       "componentId": "RadioButton",
@@ -100913,14 +100850,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 187,
       "sourceDirectory": "catalog",
-      "sourceFunction": "RadioRow",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "RadioRow"
     },
     {
       "componentId": "Shape/MaterialShapes",
@@ -122322,14 +122252,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 103,
       "sourceDirectory": "catalog",
-      "sourceFunction": "SwipeToRevealCard",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "BoxScope.() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "SwipeToRevealCard"
     },
     {
       "componentId": "SwipeToReveal/Button",
@@ -123301,14 +123224,7 @@
       "sourceModule": ":catalog",
       "bodyLine": 147,
       "sourceDirectory": "catalog",
-      "sourceFunction": "SwipeToRevealButton",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "BoxScope.() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "SwipeToRevealButton"
     },
     {
       "componentId": "ListHeader",
@@ -128763,21 +128679,14 @@
       "sourceModule": ":catalog",
       "bodyLine": 367,
       "sourceDirectory": "catalog",
-      "sourceFunction": "TextToggle",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "TextToggle"
     }
   ],
   "library": [
     "androidx.wear.compose:compose-material3"
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-17T11:35:53.240Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-17T11:55:49.451Z",
   "display": {
     "surface": "dark",
     "hero": "Media/PlayerScreen"
@@ -128843,7 +128752,7 @@
   "uiBuilderGuidelinesFile": "ui-builder.guidelines.json",
   "uiBuilderRuntime": {
     "path": "ui-builder/runtime.zip",
-    "runtimeId": "wear-m3-p2-e21ddb4e9b92",
+    "runtimeId": "wear-m3-p2-4543d6b0d1c7",
     "protocolVersion": 2,
     "integritySha256": "64ae3b7df2e119e81edd0f3b8c1219e020b08b74d855f7a22f2f3d777b9de898"
   },
