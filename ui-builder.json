@@ -11,7 +11,7 @@
     "record": {
         "file": "components.json",
         "schemaVersion": 2,
-        "components": 189
+        "components": 198
     },
     "statusSemantics": {
         "platform": "wear",
@@ -79,6 +79,28 @@
             },
             "wear-m3-samples/edge-button": {
                 "record": "samples-catalog/androidx.wear.compose.material3.AlertDialogDefaults.EdgeButton",
+                "catalogId": null,
+                "displayName": null,
+                "canvas": null,
+                "canvasMapping": null,
+                "unrolled": null,
+                "nativeOnly": false,
+                "traits": [],
+                "slots": {},
+                "stateCallbacks": {},
+                "starter": {},
+                "variantProperty": null,
+                "variants": {},
+                "excluded": null,
+                "propertyCapabilities": null,
+                "slotCapabilities": null,
+                "modifierCapabilities": null,
+                "insertContent": null,
+                "shelfRole": null,
+                "exportProjection": null
+            },
+            "wear-m3-samples/group-separator": {
+                "record": "samples-catalog/androidx.wear.compose.material3.AlertDialogDefaults.GroupSeparator",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -519,6 +541,28 @@
             },
             "wear-m3-samples/circular-progress-indicator": {
                 "record": "samples-catalog/androidx.wear.compose.material3.CircularProgressIndicatorKt.CircularProgressIndicator",
+                "catalogId": null,
+                "displayName": null,
+                "canvas": null,
+                "canvasMapping": null,
+                "unrolled": null,
+                "nativeOnly": false,
+                "traits": [],
+                "slots": {},
+                "stateCallbacks": {},
+                "starter": {},
+                "variantProperty": null,
+                "variants": {},
+                "excluded": null,
+                "propertyCapabilities": null,
+                "slotCapabilities": null,
+                "modifierCapabilities": null,
+                "insertContent": null,
+                "shelfRole": null,
+                "exportProjection": null
+            },
+            "wear-m3-samples/generic-failure-icon": {
+                "record": "samples-catalog/androidx.wear.compose.material3.ConfirmationDialogDefaults.GenericFailureIcon",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -1223,6 +1267,72 @@
             },
             "wear-m3-samples/swipe-to-reveal": {
                 "record": "samples-catalog/androidx.wear.compose.material3.SwipeToRevealKt.SwipeToReveal",
+                "catalogId": null,
+                "displayName": null,
+                "canvas": null,
+                "canvasMapping": null,
+                "unrolled": null,
+                "nativeOnly": false,
+                "traits": [],
+                "slots": {},
+                "stateCallbacks": {},
+                "starter": {},
+                "variantProperty": null,
+                "variants": {},
+                "excluded": null,
+                "propertyCapabilities": null,
+                "slotCapabilities": null,
+                "modifierCapabilities": null,
+                "insertContent": null,
+                "shelfRole": null,
+                "exportProjection": null
+            },
+            "wear-m3-samples/primary-action-button": {
+                "record": "samples-catalog/androidx.wear.compose.material3.SwipeToRevealScope.PrimaryActionButton",
+                "catalogId": null,
+                "displayName": null,
+                "canvas": null,
+                "canvasMapping": null,
+                "unrolled": null,
+                "nativeOnly": false,
+                "traits": [],
+                "slots": {},
+                "stateCallbacks": {},
+                "starter": {},
+                "variantProperty": null,
+                "variants": {},
+                "excluded": null,
+                "propertyCapabilities": null,
+                "slotCapabilities": null,
+                "modifierCapabilities": null,
+                "insertContent": null,
+                "shelfRole": null,
+                "exportProjection": null
+            },
+            "wear-m3-samples/secondary-action-button": {
+                "record": "samples-catalog/androidx.wear.compose.material3.SwipeToRevealScope.SecondaryActionButton",
+                "catalogId": null,
+                "displayName": null,
+                "canvas": null,
+                "canvasMapping": null,
+                "unrolled": null,
+                "nativeOnly": false,
+                "traits": [],
+                "slots": {},
+                "stateCallbacks": {},
+                "starter": {},
+                "variantProperty": null,
+                "variants": {},
+                "excluded": null,
+                "propertyCapabilities": null,
+                "slotCapabilities": null,
+                "modifierCapabilities": null,
+                "insertContent": null,
+                "shelfRole": null,
+                "exportProjection": null
+            },
+            "wear-m3-samples/undo-action-button": {
+                "record": "samples-catalog/androidx.wear.compose.material3.SwipeToRevealScope.UndoActionButton",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -4015,6 +4125,94 @@
                 "shelfRole": null,
                 "exportProjection": null
             },
+            "wear-m3-samples/favorite-icon": {
+                "record": "samples-catalog/androidx.wear.compose.material3.samples.icons.SampleIconsKt.FavoriteIcon",
+                "catalogId": null,
+                "displayName": null,
+                "canvas": null,
+                "canvasMapping": null,
+                "unrolled": null,
+                "nativeOnly": false,
+                "traits": [],
+                "slots": {},
+                "stateCallbacks": {},
+                "starter": {},
+                "variantProperty": null,
+                "variants": {},
+                "excluded": null,
+                "propertyCapabilities": null,
+                "slotCapabilities": null,
+                "modifierCapabilities": null,
+                "insertContent": null,
+                "shelfRole": null,
+                "exportProjection": null
+            },
+            "wear-m3-samples/headphone-icon": {
+                "record": "samples-catalog/androidx.wear.compose.material3.samples.icons.SampleIconsKt.HeadphoneIcon",
+                "catalogId": null,
+                "displayName": null,
+                "canvas": null,
+                "canvasMapping": null,
+                "unrolled": null,
+                "nativeOnly": false,
+                "traits": [],
+                "slots": {},
+                "stateCallbacks": {},
+                "starter": {},
+                "variantProperty": null,
+                "variants": {},
+                "excluded": null,
+                "propertyCapabilities": null,
+                "slotCapabilities": null,
+                "modifierCapabilities": null,
+                "insertContent": null,
+                "shelfRole": null,
+                "exportProjection": null
+            },
+            "wear-m3-samples/volume-down-icon": {
+                "record": "samples-catalog/androidx.wear.compose.material3.samples.icons.SampleIconsKt.VolumeDownIcon",
+                "catalogId": null,
+                "displayName": null,
+                "canvas": null,
+                "canvasMapping": null,
+                "unrolled": null,
+                "nativeOnly": false,
+                "traits": [],
+                "slots": {},
+                "stateCallbacks": {},
+                "starter": {},
+                "variantProperty": null,
+                "variants": {},
+                "excluded": null,
+                "propertyCapabilities": null,
+                "slotCapabilities": null,
+                "modifierCapabilities": null,
+                "insertContent": null,
+                "shelfRole": null,
+                "exportProjection": null
+            },
+            "wear-m3-samples/volume-up-icon": {
+                "record": "samples-catalog/androidx.wear.compose.material3.samples.icons.SampleIconsKt.VolumeUpIcon",
+                "catalogId": null,
+                "displayName": null,
+                "canvas": null,
+                "canvasMapping": null,
+                "unrolled": null,
+                "nativeOnly": false,
+                "traits": [],
+                "slots": {},
+                "stateCallbacks": {},
+                "starter": {},
+                "variantProperty": null,
+                "variants": {},
+                "excluded": null,
+                "propertyCapabilities": null,
+                "slotCapabilities": null,
+                "modifierCapabilities": null,
+                "insertContent": null,
+                "shelfRole": null,
+                "exportProjection": null
+            },
             "wear-m3-samples/wifi-off-icon": {
                 "record": "samples-catalog/androidx.wear.compose.material3.samples.icons.SampleIconsKt.WifiOffIcon",
                 "catalogId": null,
@@ -4060,7 +4258,8 @@
                 "exportProjection": null
             }
         },
-        "designTokens": null
+        "designTokens": null,
+        "remoteJson": null
     },
     "diagnostics": [
         {
@@ -4106,6 +4305,11 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "wear-m3-samples/edge-button",
+            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
+        },
+        {
+            "code": "component.canvas.unclaimed",
+            "subject": "wear-m3-samples/group-separator",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -4206,6 +4410,11 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "wear-m3-samples/circular-progress-indicator",
+            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
+        },
+        {
+            "code": "component.canvas.unclaimed",
+            "subject": "wear-m3-samples/generic-failure-icon",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -4366,6 +4575,21 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "wear-m3-samples/swipe-to-reveal",
+            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
+        },
+        {
+            "code": "component.canvas.unclaimed",
+            "subject": "wear-m3-samples/primary-action-button",
+            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
+        },
+        {
+            "code": "component.canvas.unclaimed",
+            "subject": "wear-m3-samples/secondary-action-button",
+            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
+        },
+        {
+            "code": "component.canvas.unclaimed",
+            "subject": "wear-m3-samples/undo-action-button",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -4996,6 +5220,26 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "wear-m3-samples/time-text-with-status-ellipsized",
+            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
+        },
+        {
+            "code": "component.canvas.unclaimed",
+            "subject": "wear-m3-samples/favorite-icon",
+            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
+        },
+        {
+            "code": "component.canvas.unclaimed",
+            "subject": "wear-m3-samples/headphone-icon",
+            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
+        },
+        {
+            "code": "component.canvas.unclaimed",
+            "subject": "wear-m3-samples/volume-down-icon",
+            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
+        },
+        {
+            "code": "component.canvas.unclaimed",
+            "subject": "wear-m3-samples/volume-up-icon",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {

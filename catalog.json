@@ -13166,8 +13166,8 @@
   "library": [
     "androidx.wear.compose:compose-material3"
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-17T11:28:13.203Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-17T11:33:39.431Z",
   "display": {
     "role": "samples"
   },
