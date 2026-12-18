@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-17T11:33:58.584Z",
+  "generatedAt": "2026-12-18T00:10:11.351Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/wear-m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "8162202b6ead77d71162e1858d748c1f89a7ff96",
+        "subject": "chore(deps): update dependency yschimke/compose-ui-builder to v3.173.0 (#1012)",
+        "at": "2026-12-18T00:03:24Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "4543d6b0d1c71d2fa388fa23492c15ebadb6d1e2",
         "subject": "fix(deps): update compose-ai-tools to v2.112.0 (#1008)",
@@ -474,14 +482,6 @@
         "sha": "4b4a3bf118d15b04242d445cf527d437833a8353",
         "subject": "chore(deps): update dependency com.android.application to v9.5.2 (#951)",
         "at": "2026-11-20T23:58:39Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "83e22a3ddc00206d404cee94ad74d2caa55893dd",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-bom to v3.143.0 (#950)",
-        "at": "2026-11-20T13:09:09Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
