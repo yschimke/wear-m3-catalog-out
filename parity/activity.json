@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-19T01:11:03.191Z",
+  "generatedAt": "2026-12-19T10:18:10.105Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/wear-m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "73243eb44c89532e16ab682de2b1a9c288d4a6e3",
+        "subject": "chore(deps): update dependency yschimke/compose-ui-builder to v3.177.0 (#1018)",
+        "at": "2026-12-19T10:12:53Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "36d59d5ddea2bce0d35fc2f0ad96a3506ad4343e",
+        "subject": "fix(deps): update compose-ai-tools (#1016)",
+        "at": "2026-12-19T01:08:15Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "46ee12cc5b77fbaa80f8905b033b34759a93af06",
         "subject": "fix(deps): update dependency androidx.activity:activity-compose to v1.13.1 (#1017)",
@@ -466,22 +482,6 @@
         "sha": "680463b06ce5507a6ea8be48ed6a77787b57deab",
         "subject": "chore(deps): update dependency yschimke/compose-ui-builder to v3.148.0 (#959)",
         "at": "2026-11-22T10:40:07Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3f819809fc491784bdd872a9fd55b4b2a33038e3",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.103.0 (#957)",
-        "at": "2026-11-22T02:37:49Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0a7b61815b1a2ea90df975a368633dbec2242dfb",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.28.2 (#955)",
-        "at": "2026-11-21T21:40:09Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
