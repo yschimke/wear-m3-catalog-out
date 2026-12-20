@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-19T14:50:57.141Z",
+  "generatedAt": "2026-12-20T06:25:30.042Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/wear-m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "2a92d3119993554d8aadb3e6c1c27db8abbc7a75",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.52.0 (#1024)",
+        "at": "2026-12-20T06:20:21Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "2ac091b0f67ed13e2e6d8c55743eff2623bf6805",
         "subject": "chore(deps): update compose-ai-tools to v2.113.3 (#1021)",
@@ -474,14 +482,6 @@
         "sha": "5b0bb56715f7ae50c8ae710da86f659f471f51ad",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.46.0 (#962)",
         "at": "2026-11-22T20:54:39Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7e36067ca51818966ad403845a020a6da7b2cb4d",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-bom to v3.149.0 (#963)",
-        "at": "2026-11-22T20:48:24Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
